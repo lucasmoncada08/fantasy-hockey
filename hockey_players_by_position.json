@@ -1,0 +1,2678 @@
+{
+  "scrapedAt": "2025-10-02T02:46:08.772Z",
+  "summary": {
+    "totalPlayers": 150,
+    "forwards": 50,
+    "defensemen": 50,
+    "goalies": 50
+  },
+  "forwards": {
+    "players": [
+      {
+        "rank": 1,
+        "name": "Nathan MacKinnon",
+        "team": "Avalanche",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 80,
+          "goals": 38,
+          "assists": 81,
+          "points": 119,
+          "plusMinus": 27,
+          "penaltyMinutes": 40,
+          "powerPlayPoints": 42,
+          "averageTimeOnIce": "22:42",
+          "shotsOnGoal": 348
+        },
+        "fantasyPoints": 247.4
+      },
+      {
+        "rank": 2,
+        "name": "Auston Matthews",
+        "team": "Maple Leafs",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 76,
+          "goals": 51,
+          "assists": 49,
+          "points": 100,
+          "plusMinus": 25,
+          "penaltyMinutes": 20,
+          "powerPlayPoints": 28,
+          "averageTimeOnIce": "20:24",
+          "shotsOnGoal": 319
+        },
+        "fantasyPoints": 250.6
+      },
+      {
+        "rank": 3,
+        "name": "David Pastrnak",
+        "team": "Bruins",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 82,
+          "goals": 44,
+          "assists": 64,
+          "points": 108,
+          "plusMinus": 18,
+          "penaltyMinutes": 44,
+          "powerPlayPoints": 29,
+          "averageTimeOnIce": "19:54",
+          "shotsOnGoal": 359
+        },
+        "fantasyPoints": 221
+      },
+      {
+        "rank": 4,
+        "name": "Connor McDavid",
+        "team": "Oilers",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 37,
+          "assists": 91,
+          "points": 128,
+          "plusMinus": 28,
+          "penaltyMinutes": 34,
+          "powerPlayPoints": 45,
+          "averageTimeOnIce": "21:54",
+          "shotsOnGoal": 277
+        },
+        "fantasyPoints": 239.2
+      },
+      {
+        "rank": 5,
+        "name": "Brady Tkachuk",
+        "team": "Senators",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 80,
+          "goals": 35,
+          "assists": 36,
+          "points": 71,
+          "plusMinus": 2,
+          "penaltyMinutes": 130,
+          "powerPlayPoints": 25,
+          "averageTimeOnIce": "18:24",
+          "shotsOnGoal": 347
+        },
+        "fantasyPoints": 194.6
+      },
+      {
+        "rank": 6,
+        "name": "Filip Forsberg",
+        "team": "Predators",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 81,
+          "goals": 39,
+          "assists": 47,
+          "points": 86,
+          "plusMinus": 14,
+          "penaltyMinutes": 42,
+          "powerPlayPoints": 29,
+          "averageTimeOnIce": "18:42",
+          "shotsOnGoal": 301
+        },
+        "fantasyPoints": 210
+      },
+      {
+        "rank": 7,
+        "name": "Leon Draisaitl",
+        "team": "Oilers",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 78,
+          "goals": 50,
+          "assists": 58,
+          "points": 108,
+          "plusMinus": 26,
+          "penaltyMinutes": 38,
+          "powerPlayPoints": 40,
+          "averageTimeOnIce": "21:48",
+          "shotsOnGoal": 246
+        },
+        "fantasyPoints": 221.4
+      },
+      {
+        "rank": 8,
+        "name": "Nikita Kucherov",
+        "team": "Lightning",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 80,
+          "goals": 40,
+          "assists": 41,
+          "points": 81,
+          "plusMinus": 17,
+          "penaltyMinutes": 34,
+          "powerPlayPoints": 48,
+          "averageTimeOnIce": "21:18",
+          "shotsOnGoal": 289
+        },
+        "fantasyPoints": 194.7
+      },
+      {
+        "rank": 9,
+        "name": "William Nylander",
+        "team": "Maple Leafs",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 82,
+          "goals": 42,
+          "assists": 44,
+          "points": 86,
+          "plusMinus": 8,
+          "penaltyMinutes": 26,
+          "powerPlayPoints": 32,
+          "averageTimeOnIce": "19:24",
+          "shotsOnGoal": 303
+        },
+        "fantasyPoints": 190.9
+      },
+      {
+        "rank": 10,
+        "name": "Artemi Panarin",
+        "team": "Rangers",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 81,
+          "goals": 40,
+          "assists": 67,
+          "points": 107,
+          "plusMinus": 12,
+          "penaltyMinutes": 26,
+          "powerPlayPoints": 41,
+          "averageTimeOnIce": "19:42",
+          "shotsOnGoal": 252
+        },
+        "fantasyPoints": 200.8
+      },
+      {
+        "rank": 11,
+        "name": "Macklin Celebrini",
+        "team": "Sharks",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 31,
+          "assists": 48,
+          "points": 79,
+          "plusMinus": -29,
+          "penaltyMinutes": 38,
+          "powerPlayPoints": 30,
+          "averageTimeOnIce": "20:06",
+          "shotsOnGoal": 296
+        },
+        "fantasyPoints": 188.3
+      },
+      {
+        "rank": 12,
+        "name": "Kyle Connor",
+        "team": "Jets",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 76,
+          "goals": 42,
+          "assists": 51,
+          "points": 93,
+          "plusMinus": -7,
+          "penaltyMinutes": 22,
+          "powerPlayPoints": 27,
+          "averageTimeOnIce": "20:18",
+          "shotsOnGoal": 278
+        },
+        "fantasyPoints": 194.3
+      },
+      {
+        "rank": 13,
+        "name": "Kirill Kaprizov",
+        "team": "Wild",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 71,
+          "goals": 43,
+          "assists": 44,
+          "points": 87,
+          "plusMinus": 16,
+          "penaltyMinutes": 34,
+          "powerPlayPoints": 34,
+          "averageTimeOnIce": "21:30",
+          "shotsOnGoal": 263
+        },
+        "fantasyPoints": 194.7
+      },
+      {
+        "rank": 14,
+        "name": "Jack Hughes",
+        "team": "Devils",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 70,
+          "goals": 31,
+          "assists": 52,
+          "points": 83,
+          "plusMinus": 9,
+          "penaltyMinutes": 20,
+          "powerPlayPoints": 32,
+          "averageTimeOnIce": "20:54",
+          "shotsOnGoal": 301
+        },
+        "fantasyPoints": 174.7
+      },
+      {
+        "rank": 15,
+        "name": "Mikko Rantanen",
+        "team": "Stars",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 80,
+          "goals": 37,
+          "assists": 55,
+          "points": 92,
+          "plusMinus": 18,
+          "penaltyMinutes": 52,
+          "powerPlayPoints": 39,
+          "averageTimeOnIce": "19:42",
+          "shotsOnGoal": 231
+        },
+        "fantasyPoints": 198.9
+      },
+      {
+        "rank": 16,
+        "name": "Alex Ovechkin",
+        "team": "Capitals",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 75,
+          "goals": 42,
+          "assists": 31,
+          "points": 73,
+          "plusMinus": -12,
+          "penaltyMinutes": 22,
+          "powerPlayPoints": 25,
+          "averageTimeOnIce": "18:18",
+          "shotsOnGoal": 289
+        },
+        "fantasyPoints": 180.8
+      },
+      {
+        "rank": 17,
+        "name": "Cole Caufield",
+        "team": "Canadiens",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 82,
+          "goals": 41,
+          "assists": 34,
+          "points": 75,
+          "plusMinus": -8,
+          "penaltyMinutes": 22,
+          "powerPlayPoints": 22,
+          "averageTimeOnIce": "18:12",
+          "shotsOnGoal": 289
+        },
+        "fantasyPoints": 179
+      },
+      {
+        "rank": 18,
+        "name": "Jack Eichel",
+        "team": "Golden Knights",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 74,
+          "goals": 30,
+          "assists": 54,
+          "points": 84,
+          "plusMinus": 22,
+          "penaltyMinutes": 14,
+          "powerPlayPoints": 27,
+          "averageTimeOnIce": "20:30",
+          "shotsOnGoal": 259
+        },
+        "fantasyPoints": 185
+      },
+      {
+        "rank": 19,
+        "name": "Steven Stamkos",
+        "team": "Predators",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 81,
+          "goals": 36,
+          "assists": 42,
+          "points": 78,
+          "plusMinus": -23,
+          "penaltyMinutes": 42,
+          "powerPlayPoints": 35,
+          "averageTimeOnIce": "18:12",
+          "shotsOnGoal": 239
+        },
+        "fantasyPoints": 184.7
+      },
+      {
+        "rank": 20,
+        "name": "Jake Guentzel",
+        "team": "Lightning",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 76,
+          "goals": 42,
+          "assists": 37,
+          "points": 79,
+          "plusMinus": 27,
+          "penaltyMinutes": 32,
+          "powerPlayPoints": 26,
+          "averageTimeOnIce": "20:06",
+          "shotsOnGoal": 248
+        },
+        "fantasyPoints": 184.9
+      },
+      {
+        "rank": 21,
+        "name": "Kirill Marchenko",
+        "team": "Blue Jackets",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 78,
+          "goals": 36,
+          "assists": 48,
+          "points": 84,
+          "plusMinus": 18,
+          "penaltyMinutes": 26,
+          "powerPlayPoints": 29,
+          "averageTimeOnIce": "19:12",
+          "shotsOnGoal": 243
+        },
+        "fantasyPoints": 183.9
+      },
+      {
+        "rank": 22,
+        "name": "Brayden Point",
+        "team": "Lightning",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 80,
+          "goals": 44,
+          "assists": 43,
+          "points": 87,
+          "plusMinus": 6,
+          "penaltyMinutes": 10,
+          "powerPlayPoints": 32,
+          "averageTimeOnIce": "19:36",
+          "shotsOnGoal": 215
+        },
+        "fantasyPoints": 192.8
+      },
+      {
+        "rank": 23,
+        "name": "J.T. Miller",
+        "team": "Rangers",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 78,
+          "goals": 33,
+          "assists": 51,
+          "points": 84,
+          "plusMinus": 7,
+          "penaltyMinutes": 62,
+          "powerPlayPoints": 29,
+          "averageTimeOnIce": "19:06",
+          "shotsOnGoal": 201
+        },
+        "fantasyPoints": 196.9
+      },
+      {
+        "rank": 24,
+        "name": "Tim Stutzle",
+        "team": "Senators",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 31,
+          "assists": 53,
+          "points": 84,
+          "plusMinus": 10,
+          "penaltyMinutes": 34,
+          "powerPlayPoints": 29,
+          "averageTimeOnIce": "20:42",
+          "shotsOnGoal": 231
+        },
+        "fantasyPoints": 186.9
+      },
+      {
+        "rank": 25,
+        "name": "Sidney Crosby",
+        "team": "Penguins",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 80,
+          "goals": 33,
+          "assists": 59,
+          "points": 92,
+          "plusMinus": 6,
+          "penaltyMinutes": 38,
+          "powerPlayPoints": 26,
+          "averageTimeOnIce": "20:06",
+          "shotsOnGoal": 231
+        },
+        "fantasyPoints": 187.9
+      },
+      {
+        "rank": 26,
+        "name": "Adrian Kempe",
+        "team": "Kings",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 80,
+          "goals": 36,
+          "assists": 42,
+          "points": 78,
+          "plusMinus": 26,
+          "penaltyMinutes": 48,
+          "powerPlayPoints": 25,
+          "averageTimeOnIce": "19:00",
+          "shotsOnGoal": 248
+        },
+        "fantasyPoints": 180.3
+      },
+      {
+        "rank": 27,
+        "name": "Sam Reinhart",
+        "team": "Panthers",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 80,
+          "goals": 38,
+          "assists": 39,
+          "points": 77,
+          "plusMinus": 14,
+          "penaltyMinutes": 18,
+          "powerPlayPoints": 26,
+          "averageTimeOnIce": "20:18",
+          "shotsOnGoal": 218
+        },
+        "fantasyPoints": 191.4
+      },
+      {
+        "rank": 28,
+        "name": "Jason Robertson",
+        "team": "Stars",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 82,
+          "goals": 37,
+          "assists": 50,
+          "points": 87,
+          "plusMinus": 17,
+          "penaltyMinutes": 20,
+          "powerPlayPoints": 22,
+          "averageTimeOnIce": "18:06",
+          "shotsOnGoal": 236
+        },
+        "fantasyPoints": 184.9
+      },
+      {
+        "rank": 29,
+        "name": "Martin Necas",
+        "team": "Avalanche",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 80,
+          "goals": 32,
+          "assists": 49,
+          "points": 81,
+          "plusMinus": 7,
+          "penaltyMinutes": 34,
+          "powerPlayPoints": 29,
+          "averageTimeOnIce": "17:48",
+          "shotsOnGoal": 244
+        },
+        "fantasyPoints": 172.8
+      },
+      {
+        "rank": 30,
+        "name": "John Tavares",
+        "team": "Maple Leafs",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 76,
+          "goals": 31,
+          "assists": 37,
+          "points": 68,
+          "plusMinus": 9,
+          "penaltyMinutes": 44,
+          "powerPlayPoints": 21,
+          "averageTimeOnIce": "18:12",
+          "shotsOnGoal": 263
+        },
+        "fantasyPoints": 168.6
+      },
+      {
+        "rank": 31,
+        "name": "Tage Thompson",
+        "team": "Sabres",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 75,
+          "goals": 42,
+          "assists": 31,
+          "points": 73,
+          "plusMinus": -5,
+          "penaltyMinutes": 42,
+          "powerPlayPoints": 21,
+          "averageTimeOnIce": "18:30",
+          "shotsOnGoal": 251
+        },
+        "fantasyPoints": 172.7
+      },
+      {
+        "rank": 32,
+        "name": "Elias Pettersson",
+        "team": "Canucks",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 79,
+          "goals": 22,
+          "assists": 51,
+          "points": 73,
+          "plusMinus": 15,
+          "penaltyMinutes": 14,
+          "powerPlayPoints": 23,
+          "averageTimeOnIce": "18:48",
+          "shotsOnGoal": 223
+        },
+        "fantasyPoints": 178.9
+      },
+      {
+        "rank": 33,
+        "name": "Clayton Keller",
+        "team": "Mammoth",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 79,
+          "goals": 33,
+          "assists": 51,
+          "points": 84,
+          "plusMinus": -15,
+          "penaltyMinutes": 30,
+          "powerPlayPoints": 35,
+          "averageTimeOnIce": "19:24",
+          "shotsOnGoal": 224
+        },
+        "fantasyPoints": 173.7
+      },
+      {
+        "rank": 34,
+        "name": "Matt Coronato",
+        "team": "Flames",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 78,
+          "goals": 36,
+          "assists": 34,
+          "points": 70,
+          "plusMinus": 16,
+          "penaltyMinutes": 42,
+          "powerPlayPoints": 25,
+          "averageTimeOnIce": "16:48",
+          "shotsOnGoal": 248
+        },
+        "fantasyPoints": 168.4
+      },
+      {
+        "rank": 35,
+        "name": "Nazem Kadri",
+        "team": "Flames",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 82,
+          "goals": 32,
+          "assists": 34,
+          "points": 66,
+          "plusMinus": -18,
+          "penaltyMinutes": 58,
+          "powerPlayPoints": 22,
+          "averageTimeOnIce": "18:48",
+          "shotsOnGoal": 278
+        },
+        "fantasyPoints": 157.4
+      },
+      {
+        "rank": 36,
+        "name": "Matt Boldy",
+        "team": "Wild",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 27,
+          "assists": 41,
+          "points": 68,
+          "plusMinus": 6,
+          "penaltyMinutes": 48,
+          "powerPlayPoints": 23,
+          "averageTimeOnIce": "19:48",
+          "shotsOnGoal": 263
+        },
+        "fantasyPoints": 162.6
+      },
+      {
+        "rank": 37,
+        "name": "Dylan Guenther",
+        "team": "Mammoth",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 31,
+          "assists": 37,
+          "points": 68,
+          "plusMinus": -10,
+          "penaltyMinutes": 32,
+          "powerPlayPoints": 33,
+          "averageTimeOnIce": "16:42",
+          "shotsOnGoal": 233
+        },
+        "fantasyPoints": 168.4
+      },
+      {
+        "rank": 38,
+        "name": "Adam Fantilli",
+        "team": "Blue Jackets",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 80,
+          "goals": 37,
+          "assists": 27,
+          "points": 64,
+          "plusMinus": 16,
+          "penaltyMinutes": 20,
+          "powerPlayPoints": 16,
+          "averageTimeOnIce": "18:06",
+          "shotsOnGoal": 231
+        },
+        "fantasyPoints": 176
+      },
+      {
+        "rank": 39,
+        "name": "Vincent Trocheck",
+        "team": "Rangers",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 82,
+          "goals": 25,
+          "assists": 41,
+          "points": 66,
+          "plusMinus": 10,
+          "penaltyMinutes": 48,
+          "powerPlayPoints": 18,
+          "averageTimeOnIce": "21:18",
+          "shotsOnGoal": 208
+        },
+        "fantasyPoints": 184.1
+      },
+      {
+        "rank": 40,
+        "name": "Alex DeBrincat",
+        "team": "Red Wings",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 82,
+          "goals": 35,
+          "assists": 38,
+          "points": 73,
+          "plusMinus": -21,
+          "penaltyMinutes": 36,
+          "powerPlayPoints": 27,
+          "averageTimeOnIce": "17:54",
+          "shotsOnGoal": 240
+        },
+        "fantasyPoints": 168.4
+      },
+      {
+        "rank": 41,
+        "name": "Mark Scheifele",
+        "team": "Jets",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 37,
+          "assists": 47,
+          "points": 84,
+          "plusMinus": 13,
+          "penaltyMinutes": 58,
+          "powerPlayPoints": 23,
+          "averageTimeOnIce": "20:24",
+          "shotsOnGoal": 201
+        },
+        "fantasyPoints": 184.6
+      },
+      {
+        "rank": 42,
+        "name": "Mitch Marner",
+        "team": "Golden Knights",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 78,
+          "goals": 33,
+          "assists": 54,
+          "points": 87,
+          "plusMinus": 19,
+          "penaltyMinutes": 18,
+          "powerPlayPoints": 29,
+          "averageTimeOnIce": "21:24",
+          "shotsOnGoal": 202
+        },
+        "fantasyPoints": 179.9
+      },
+      {
+        "rank": 43,
+        "name": "Dylan Larkin",
+        "team": "Red Wings",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 75,
+          "goals": 32,
+          "assists": 41,
+          "points": 73,
+          "plusMinus": -12,
+          "penaltyMinutes": 42,
+          "powerPlayPoints": 26,
+          "averageTimeOnIce": "20:00",
+          "shotsOnGoal": 243
+        },
+        "fantasyPoints": 165.2
+      },
+      {
+        "rank": 44,
+        "name": "Brandon Hagel",
+        "team": "Lightning",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 82,
+          "goals": 33,
+          "assists": 48,
+          "points": 81,
+          "plusMinus": 28,
+          "penaltyMinutes": 62,
+          "powerPlayPoints": 13,
+          "averageTimeOnIce": "19:54",
+          "shotsOnGoal": 211
+        },
+        "fantasyPoints": 178.2
+      },
+      {
+        "rank": 45,
+        "name": "Jesper Bratt",
+        "team": "Devils",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 82,
+          "goals": 24,
+          "assists": 62,
+          "points": 86,
+          "plusMinus": 11,
+          "penaltyMinutes": 16,
+          "powerPlayPoints": 29,
+          "averageTimeOnIce": "19:00",
+          "shotsOnGoal": 202
+        },
+        "fantasyPoints": 171.8
+      },
+      {
+        "rank": 46,
+        "name": "Dylan Holloway",
+        "team": "Blues",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 78,
+          "goals": 31,
+          "assists": 41,
+          "points": 72,
+          "plusMinus": 19,
+          "penaltyMinutes": 28,
+          "powerPlayPoints": 19,
+          "averageTimeOnIce": "16:18",
+          "shotsOnGoal": 209
+        },
+        "fantasyPoints": 175
+      },
+      {
+        "rank": 47,
+        "name": "Jordan Kyrou",
+        "team": "Blues",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 81,
+          "goals": 35,
+          "assists": 36,
+          "points": 71,
+          "plusMinus": -18,
+          "penaltyMinutes": 22,
+          "powerPlayPoints": 20,
+          "averageTimeOnIce": "17:54",
+          "shotsOnGoal": 244
+        },
+        "fantasyPoints": 160
+      },
+      {
+        "rank": 48,
+        "name": "Bo Horvat",
+        "team": "Islanders",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 81,
+          "goals": 31,
+          "assists": 34,
+          "points": 65,
+          "plusMinus": -6,
+          "penaltyMinutes": 24,
+          "powerPlayPoints": 15,
+          "averageTimeOnIce": "20:00",
+          "shotsOnGoal": 249
+        },
+        "fantasyPoints": 158.7
+      },
+      {
+        "rank": 49,
+        "name": "Pavel Dorofeyev",
+        "team": "Golden Knights",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 80,
+          "goals": 38,
+          "assists": 18,
+          "points": 56,
+          "plusMinus": 6,
+          "penaltyMinutes": 32,
+          "powerPlayPoints": 20,
+          "averageTimeOnIce": "16:18",
+          "shotsOnGoal": 269
+        },
+        "fantasyPoints": 148.7
+      },
+      {
+        "rank": 50,
+        "name": "Connor Bedard",
+        "team": "Blackhawks",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 76,
+          "goals": 25,
+          "assists": 47,
+          "points": 72,
+          "plusMinus": -28,
+          "penaltyMinutes": 52,
+          "powerPlayPoints": 34,
+          "averageTimeOnIce": "20:00",
+          "shotsOnGoal": 221
+        },
+        "fantasyPoints": 160.7
+      }
+    ],
+    "totalScraped": 50,
+    "lastPage": 1
+  },
+  "defensemen": {
+    "players": [
+      {
+        "rank": 1,
+        "name": "Cale Makar",
+        "team": "Avalanche",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 78,
+          "goals": 27,
+          "assists": 64,
+          "points": 91,
+          "plusMinus": 22,
+          "penaltyMinutes": 18,
+          "powerPlayPoints": 36,
+          "averageTimeOnIce": "25:42",
+          "shotsOnGoal": 235
+        },
+        "fantasyPoints": 233.4
+      },
+      {
+        "rank": 2,
+        "name": "Roman Josi",
+        "team": "Predators",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 71,
+          "goals": 15,
+          "assists": 38,
+          "points": 53,
+          "plusMinus": -6,
+          "penaltyMinutes": 42,
+          "powerPlayPoints": 26,
+          "averageTimeOnIce": "24:48",
+          "shotsOnGoal": 264
+        },
+        "fantasyPoints": 185.8
+      },
+      {
+        "rank": 3,
+        "name": "MacKenzie Weegar",
+        "team": "Flames",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 81,
+          "goals": 9,
+          "assists": 41,
+          "points": 50,
+          "plusMinus": 13,
+          "penaltyMinutes": 42,
+          "powerPlayPoints": 16,
+          "averageTimeOnIce": "23:42",
+          "shotsOnGoal": 197
+        },
+        "fantasyPoints": 207.4
+      },
+      {
+        "rank": 4,
+        "name": "Rasmus Dahlin",
+        "team": "Sabres",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 79,
+          "goals": 18,
+          "assists": 48,
+          "points": 66,
+          "plusMinus": 13,
+          "penaltyMinutes": 62,
+          "powerPlayPoints": 21,
+          "averageTimeOnIce": "24:48",
+          "shotsOnGoal": 218
+        },
+        "fantasyPoints": 190.9
+      },
+      {
+        "rank": 5,
+        "name": "Evan Bouchard",
+        "team": "Oilers",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 81,
+          "goals": 15,
+          "assists": 54,
+          "points": 69,
+          "plusMinus": 23,
+          "penaltyMinutes": 32,
+          "powerPlayPoints": 29,
+          "averageTimeOnIce": "23:06",
+          "shotsOnGoal": 224
+        },
+        "fantasyPoints": 179.3
+      },
+      {
+        "rank": 6,
+        "name": "Zach Werenski",
+        "team": "Blue Jackets",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 13,
+          "assists": 49,
+          "points": 62,
+          "plusMinus": 9,
+          "penaltyMinutes": 26,
+          "powerPlayPoints": 21,
+          "averageTimeOnIce": "25:48",
+          "shotsOnGoal": 233
+        },
+        "fantasyPoints": 178.4
+      },
+      {
+        "rank": 7,
+        "name": "Victor Hedman",
+        "team": "Lightning",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 15,
+          "assists": 54,
+          "points": 69,
+          "plusMinus": 18,
+          "penaltyMinutes": 42,
+          "powerPlayPoints": 32,
+          "averageTimeOnIce": "23:36",
+          "shotsOnGoal": 191
+        },
+        "fantasyPoints": 188.4
+      },
+      {
+        "rank": 8,
+        "name": "Quinn Hughes",
+        "team": "Canucks",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 17,
+          "assists": 71,
+          "points": 88,
+          "plusMinus": 16,
+          "penaltyMinutes": 34,
+          "powerPlayPoints": 32,
+          "averageTimeOnIce": "25:42",
+          "shotsOnGoal": 212
+        },
+        "fantasyPoints": 174.2
+      },
+      {
+        "rank": 9,
+        "name": "Moritz Seider",
+        "team": "Red Wings",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 82,
+          "goals": 8,
+          "assists": 34,
+          "points": 42,
+          "plusMinus": -8,
+          "penaltyMinutes": 40,
+          "powerPlayPoints": 20,
+          "averageTimeOnIce": "24:30",
+          "shotsOnGoal": 156
+        },
+        "fantasyPoints": 193.1
+      },
+      {
+        "rank": 10,
+        "name": "John Carlson",
+        "team": "Capitals",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 80,
+          "goals": 8,
+          "assists": 47,
+          "points": 55,
+          "plusMinus": 6,
+          "penaltyMinutes": 32,
+          "powerPlayPoints": 19,
+          "averageTimeOnIce": "23:42",
+          "shotsOnGoal": 179
+        },
+        "fantasyPoints": 180
+      },
+      {
+        "rank": 11,
+        "name": "Jake Sanderson",
+        "team": "Senators",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 79,
+          "goals": 12,
+          "assists": 31,
+          "points": 43,
+          "plusMinus": 4,
+          "penaltyMinutes": 18,
+          "powerPlayPoints": 22,
+          "averageTimeOnIce": "24:06",
+          "shotsOnGoal": 191
+        },
+        "fantasyPoints": 165.5
+      },
+      {
+        "rank": 12,
+        "name": "Jackson LaCombe",
+        "team": "Ducks",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 18,
+          "assists": 41,
+          "points": 59,
+          "plusMinus": 12,
+          "penaltyMinutes": 32,
+          "powerPlayPoints": 18,
+          "averageTimeOnIce": "21:54",
+          "shotsOnGoal": 168
+        },
+        "fantasyPoints": 175.4
+      },
+      {
+        "rank": 13,
+        "name": "Josh Morrissey",
+        "team": "Jets",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 80,
+          "goals": 13,
+          "assists": 57,
+          "points": 70,
+          "plusMinus": 15,
+          "penaltyMinutes": 36,
+          "powerPlayPoints": 21,
+          "averageTimeOnIce": "24:18",
+          "shotsOnGoal": 175
+        },
+        "fantasyPoints": 171.4
+      },
+      {
+        "rank": 14,
+        "name": "Mikhail Sergachev",
+        "team": "Mammoth",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 78,
+          "goals": 11,
+          "assists": 43,
+          "points": 54,
+          "plusMinus": -14,
+          "penaltyMinutes": 48,
+          "powerPlayPoints": 24,
+          "averageTimeOnIce": "24:42",
+          "shotsOnGoal": 164
+        },
+        "fantasyPoints": 170.5
+      },
+      {
+        "rank": 15,
+        "name": "Erik Karlsson",
+        "team": "Penguins",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 82,
+          "goals": 12,
+          "assists": 52,
+          "points": 64,
+          "plusMinus": -18,
+          "penaltyMinutes": 24,
+          "powerPlayPoints": 20,
+          "averageTimeOnIce": "23:48",
+          "shotsOnGoal": 201
+        },
+        "fantasyPoints": 156.9
+      },
+      {
+        "rank": 16,
+        "name": "Adam Fox",
+        "team": "Rangers",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 75,
+          "goals": 15,
+          "assists": 54,
+          "points": 69,
+          "plusMinus": 18,
+          "penaltyMinutes": 34,
+          "powerPlayPoints": 26,
+          "averageTimeOnIce": "23:24",
+          "shotsOnGoal": 141
+        },
+        "fantasyPoints": 175.7
+      },
+      {
+        "rank": 17,
+        "name": "Brandon Montour",
+        "team": "Kraken",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 79,
+          "goals": 14,
+          "assists": 29,
+          "points": 43,
+          "plusMinus": -12,
+          "penaltyMinutes": 54,
+          "powerPlayPoints": 19,
+          "averageTimeOnIce": "23:00",
+          "shotsOnGoal": 224
+        },
+        "fantasyPoints": 143.3
+      },
+      {
+        "rank": 18,
+        "name": "Mike Matheson",
+        "team": "Canadiens",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 79,
+          "goals": 7,
+          "assists": 37,
+          "points": 44,
+          "plusMinus": -15,
+          "penaltyMinutes": 52,
+          "powerPlayPoints": 13,
+          "averageTimeOnIce": "25:06",
+          "shotsOnGoal": 159
+        },
+        "fantasyPoints": 171.1
+      },
+      {
+        "rank": 19,
+        "name": "Noah Dobson",
+        "team": "Canadiens",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 9,
+          "assists": 34,
+          "points": 43,
+          "plusMinus": 10,
+          "penaltyMinutes": 34,
+          "powerPlayPoints": 13,
+          "averageTimeOnIce": "23:36",
+          "shotsOnGoal": 189
+        },
+        "fantasyPoints": 152.5
+      },
+      {
+        "rank": 20,
+        "name": "Rasmus Andersson",
+        "team": "Flames",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 79,
+          "goals": 10,
+          "assists": 29,
+          "points": 39,
+          "plusMinus": -29,
+          "penaltyMinutes": 52,
+          "powerPlayPoints": 13,
+          "averageTimeOnIce": "24:00",
+          "shotsOnGoal": 158
+        },
+        "fantasyPoints": 165.7
+      },
+      {
+        "rank": 21,
+        "name": "Brock Faber",
+        "team": "Wild",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 79,
+          "goals": 13,
+          "assists": 33,
+          "points": 46,
+          "plusMinus": 5,
+          "penaltyMinutes": 28,
+          "powerPlayPoints": 19,
+          "averageTimeOnIce": "25:12",
+          "shotsOnGoal": 173
+        },
+        "fantasyPoints": 152.6
+      },
+      {
+        "rank": 22,
+        "name": "Kris Letang",
+        "team": "Penguins",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 11,
+          "assists": 33,
+          "points": 44,
+          "plusMinus": -7,
+          "penaltyMinutes": 54,
+          "powerPlayPoints": 15,
+          "averageTimeOnIce": "23:48",
+          "shotsOnGoal": 165
+        },
+        "fantasyPoints": 157
+      },
+      {
+        "rank": 23,
+        "name": "Charlie McAvoy",
+        "team": "Bruins",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 71,
+          "goals": 10,
+          "assists": 37,
+          "points": 47,
+          "plusMinus": 19,
+          "penaltyMinutes": 62,
+          "powerPlayPoints": 17,
+          "averageTimeOnIce": "23:48",
+          "shotsOnGoal": 151
+        },
+        "fantasyPoints": 159.7
+      },
+      {
+        "rank": 24,
+        "name": "Seth Jones",
+        "team": "Panthers",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 71,
+          "goals": 11,
+          "assists": 31,
+          "points": 42,
+          "plusMinus": -16,
+          "penaltyMinutes": 32,
+          "powerPlayPoints": 20,
+          "averageTimeOnIce": "24:18",
+          "shotsOnGoal": 159
+        },
+        "fantasyPoints": 152.3
+      },
+      {
+        "rank": 25,
+        "name": "Neal Pionk",
+        "team": "Jets",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 12,
+          "assists": 33,
+          "points": 45,
+          "plusMinus": 17,
+          "penaltyMinutes": 52,
+          "powerPlayPoints": 12,
+          "averageTimeOnIce": "21:54",
+          "shotsOnGoal": 158
+        },
+        "fantasyPoints": 155.4
+      },
+      {
+        "rank": 26,
+        "name": "Jakob Chychrun",
+        "team": "Capitals",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 75,
+          "goals": 13,
+          "assists": 28,
+          "points": 41,
+          "plusMinus": 14,
+          "penaltyMinutes": 58,
+          "powerPlayPoints": 17,
+          "averageTimeOnIce": "21:24",
+          "shotsOnGoal": 183
+        },
+        "fantasyPoints": 143.4
+      },
+      {
+        "rank": 27,
+        "name": "Darnell Nurse",
+        "team": "Oilers",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 78,
+          "goals": 7,
+          "assists": 27,
+          "points": 34,
+          "plusMinus": 14,
+          "penaltyMinutes": 68,
+          "powerPlayPoints": 3,
+          "averageTimeOnIce": "22:18",
+          "shotsOnGoal": 164
+        },
+        "fantasyPoints": 155.2
+      },
+      {
+        "rank": 28,
+        "name": "Thomas Harley",
+        "team": "Stars",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 79,
+          "goals": 15,
+          "assists": 33,
+          "points": 48,
+          "plusMinus": 31,
+          "penaltyMinutes": 16,
+          "powerPlayPoints": 13,
+          "averageTimeOnIce": "22:36",
+          "shotsOnGoal": 162
+        },
+        "fantasyPoints": 150.4
+      },
+      {
+        "rank": 29,
+        "name": "Colton Parayko",
+        "team": "Blues",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 14,
+          "assists": 27,
+          "points": 41,
+          "plusMinus": 11,
+          "penaltyMinutes": 30,
+          "powerPlayPoints": 2,
+          "averageTimeOnIce": "23:42",
+          "shotsOnGoal": 146
+        },
+        "fantasyPoints": 162.2
+      },
+      {
+        "rank": 30,
+        "name": "Miro Heiskanen",
+        "team": "Stars",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 74,
+          "goals": 8,
+          "assists": 47,
+          "points": 55,
+          "plusMinus": 11,
+          "penaltyMinutes": 30,
+          "powerPlayPoints": 25,
+          "averageTimeOnIce": "25:12",
+          "shotsOnGoal": 163
+        },
+        "fantasyPoints": 144.1
+      },
+      {
+        "rank": 31,
+        "name": "Dougie Hamilton",
+        "team": "Devils",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 69,
+          "goals": 11,
+          "assists": 37,
+          "points": 48,
+          "plusMinus": 14,
+          "penaltyMinutes": 34,
+          "powerPlayPoints": 13,
+          "averageTimeOnIce": "20:24",
+          "shotsOnGoal": 191
+        },
+        "fantasyPoints": 136.2
+      },
+      {
+        "rank": 32,
+        "name": "Lane Hutson",
+        "team": "Canadiens",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 81,
+          "goals": 7,
+          "assists": 52,
+          "points": 59,
+          "plusMinus": 8,
+          "penaltyMinutes": 42,
+          "powerPlayPoints": 19,
+          "averageTimeOnIce": "23:24",
+          "shotsOnGoal": 119
+        },
+        "fantasyPoints": 157.6
+      },
+      {
+        "rank": 33,
+        "name": "Morgan Rielly",
+        "team": "Maple Leafs",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 6,
+          "assists": 41,
+          "points": 47,
+          "plusMinus": -7,
+          "penaltyMinutes": 24,
+          "powerPlayPoints": 15,
+          "averageTimeOnIce": "21:48",
+          "shotsOnGoal": 139
+        },
+        "fantasyPoints": 146.6
+      },
+      {
+        "rank": 34,
+        "name": "Gustav Forsling",
+        "team": "Panthers",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 81,
+          "goals": 12,
+          "assists": 26,
+          "points": 38,
+          "plusMinus": 37,
+          "penaltyMinutes": 32,
+          "powerPlayPoints": 1,
+          "averageTimeOnIce": "22:42",
+          "shotsOnGoal": 190
+        },
+        "fantasyPoints": 132.7
+      },
+      {
+        "rank": 35,
+        "name": "Jake Walman",
+        "team": "Oilers",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 66,
+          "goals": 10,
+          "assists": 25,
+          "points": 35,
+          "plusMinus": -6,
+          "penaltyMinutes": 44,
+          "powerPlayPoints": 5,
+          "averageTimeOnIce": "22:48",
+          "shotsOnGoal": 146
+        },
+        "fantasyPoints": 145
+      },
+      {
+        "rank": 36,
+        "name": "Noah Hanifin",
+        "team": "Golden Knights",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 81,
+          "goals": 11,
+          "assists": 32,
+          "points": 43,
+          "plusMinus": 15,
+          "penaltyMinutes": 18,
+          "powerPlayPoints": 9,
+          "averageTimeOnIce": "21:48",
+          "shotsOnGoal": 161
+        },
+        "fantasyPoints": 136.4
+      },
+      {
+        "rank": 37,
+        "name": "Drew Doughty",
+        "team": "Kings",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 8,
+          "assists": 31,
+          "points": 39,
+          "plusMinus": 13,
+          "penaltyMinutes": 36,
+          "powerPlayPoints": 21,
+          "averageTimeOnIce": "24:24",
+          "shotsOnGoal": 128
+        },
+        "fantasyPoints": 140.1
+      },
+      {
+        "rank": 38,
+        "name": "Devon Toews",
+        "team": "Avalanche",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 79,
+          "goals": 11,
+          "assists": 37,
+          "points": 48,
+          "plusMinus": 29,
+          "penaltyMinutes": 24,
+          "powerPlayPoints": 4,
+          "averageTimeOnIce": "24:36",
+          "shotsOnGoal": 152
+        },
+        "fantasyPoints": 139.6
+      },
+      {
+        "rank": 39,
+        "name": "Brady Skjei",
+        "team": "Predators",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 81,
+          "goals": 11,
+          "assists": 27,
+          "points": 38,
+          "plusMinus": 9,
+          "penaltyMinutes": 40,
+          "powerPlayPoints": 12,
+          "averageTimeOnIce": "21:42",
+          "shotsOnGoal": 177
+        },
+        "fantasyPoints": 124.5
+      },
+      {
+        "rank": 40,
+        "name": "K'Andre Miller",
+        "team": "Hurricanes",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 12,
+          "assists": 31,
+          "points": 43,
+          "plusMinus": 19,
+          "penaltyMinutes": 38,
+          "powerPlayPoints": 14,
+          "averageTimeOnIce": "21:48",
+          "shotsOnGoal": 122
+        },
+        "fantasyPoints": 145.4
+      },
+      {
+        "rank": 41,
+        "name": "Sean Durzi",
+        "team": "Mammoth",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 70,
+          "goals": 8,
+          "assists": 28,
+          "points": 36,
+          "plusMinus": 11,
+          "penaltyMinutes": 52,
+          "powerPlayPoints": 16,
+          "averageTimeOnIce": "20:48",
+          "shotsOnGoal": 121
+        },
+        "fantasyPoints": 144.5
+      },
+      {
+        "rank": 42,
+        "name": "Jacob Trouba",
+        "team": "Ducks",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 73,
+          "goals": 4,
+          "assists": 14,
+          "points": 18,
+          "plusMinus": -12,
+          "penaltyMinutes": 70,
+          "powerPlayPoints": 2,
+          "averageTimeOnIce": "20:12",
+          "shotsOnGoal": 117
+        },
+        "fantasyPoints": 152
+      },
+      {
+        "rank": 43,
+        "name": "Kaiden Guhle",
+        "team": "Canadiens",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 71,
+          "goals": 8,
+          "assists": 18,
+          "points": 26,
+          "plusMinus": 12,
+          "penaltyMinutes": 64,
+          "powerPlayPoints": 0,
+          "averageTimeOnIce": "21:06",
+          "shotsOnGoal": 107
+        },
+        "fantasyPoints": 154
+      },
+      {
+        "rank": 44,
+        "name": "Adam Larsson",
+        "team": "Kraken",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 82,
+          "goals": 8,
+          "assists": 19,
+          "points": 27,
+          "plusMinus": 19,
+          "penaltyMinutes": 44,
+          "powerPlayPoints": 0,
+          "averageTimeOnIce": "21:54",
+          "shotsOnGoal": 137
+        },
+        "fantasyPoints": 141.6
+      },
+      {
+        "rank": 45,
+        "name": "Brandt Clarke",
+        "team": "Kings",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 79,
+          "goals": 7,
+          "assists": 31,
+          "points": 38,
+          "plusMinus": 15,
+          "penaltyMinutes": 52,
+          "powerPlayPoints": 8,
+          "averageTimeOnIce": "17:12",
+          "shotsOnGoal": 148
+        },
+        "fantasyPoints": 132.9
+      },
+      {
+        "rank": 46,
+        "name": "Simon Edvinsson",
+        "team": "Red Wings",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 77,
+          "goals": 9,
+          "assists": 33,
+          "points": 42,
+          "plusMinus": 16,
+          "penaltyMinutes": 72,
+          "powerPlayPoints": 0,
+          "averageTimeOnIce": "21:48",
+          "shotsOnGoal": 109
+        },
+        "fantasyPoints": 151.3
+      },
+      {
+        "rank": 47,
+        "name": "Brent Burns",
+        "team": "Avalanche",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 82,
+          "goals": 7,
+          "assists": 26,
+          "points": 33,
+          "plusMinus": 15,
+          "penaltyMinutes": 26,
+          "powerPlayPoints": 8,
+          "averageTimeOnIce": "20:36",
+          "shotsOnGoal": 192
+        },
+        "fantasyPoints": 111.6
+      },
+      {
+        "rank": 48,
+        "name": "Jared Spurgeon",
+        "team": "Wild",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 71,
+          "goals": 9,
+          "assists": 24,
+          "points": 33,
+          "plusMinus": 15,
+          "penaltyMinutes": 14,
+          "powerPlayPoints": 8,
+          "averageTimeOnIce": "20:18",
+          "shotsOnGoal": 137
+        },
+        "fantasyPoints": 133.2
+      },
+      {
+        "rank": 49,
+        "name": "Shea Theodore",
+        "team": "Golden Knights",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 65,
+          "goals": 9,
+          "assists": 38,
+          "points": 47,
+          "plusMinus": 15,
+          "penaltyMinutes": 20,
+          "powerPlayPoints": 16,
+          "averageTimeOnIce": "22:00",
+          "shotsOnGoal": 156
+        },
+        "fantasyPoints": 121.3
+      },
+      {
+        "rank": 50,
+        "name": "Mattias Ekholm",
+        "team": "Oilers",
+        "position": "D",
+        "year2026Projections": {
+          "gamesPlayed": 68,
+          "goals": 11,
+          "assists": 27,
+          "points": 38,
+          "plusMinus": 25,
+          "penaltyMinutes": 34,
+          "powerPlayPoints": 5,
+          "averageTimeOnIce": "21:48",
+          "shotsOnGoal": 166
+        },
+        "fantasyPoints": 121.2
+      }
+    ],
+    "totalScraped": 50,
+    "lastPage": 1
+  },
+  "goalies": {
+    "players": [
+      {
+        "rank": 1,
+        "name": "Connor Hellebuyck",
+        "team": "Jets",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 62,
+          "wins": 42,
+          "losses": 15,
+          "shutouts": 2.15,
+          "minutes": 3720,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.06,
+          "savePercentage": 0.2534
+        },
+        "fantasyPoints": 253.4
+      },
+      {
+        "rank": 2,
+        "name": "Jake Oettinger",
+        "team": "Stars",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 60,
+          "wins": 37,
+          "losses": 19,
+          "shutouts": 2.41,
+          "minutes": 3600,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.04,
+          "savePercentage": 0.204
+        },
+        "fantasyPoints": 204
+      },
+      {
+        "rank": 3,
+        "name": "Andrei Vasilevskiy",
+        "team": "Lightning",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 65,
+          "wins": 40,
+          "losses": 20,
+          "shutouts": 2.63,
+          "minutes": 3900,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.06,
+          "savePercentage": 0.1876
+        },
+        "fantasyPoints": 187.6
+      },
+      {
+        "rank": 4,
+        "name": "Igor Shesterkin",
+        "team": "Rangers",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 62,
+          "wins": 36,
+          "losses": 21,
+          "shutouts": 2.59,
+          "minutes": 3720,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.05,
+          "savePercentage": 0.1778
+        },
+        "fantasyPoints": 177.8
+      },
+      {
+        "rank": 5,
+        "name": "Filip Gustavsson",
+        "team": "Wild",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 62,
+          "wins": 37,
+          "losses": 19,
+          "shutouts": 2.76,
+          "minutes": 3720,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.06,
+          "savePercentage": 0.1716
+        },
+        "fantasyPoints": 171.6
+      },
+      {
+        "rank": 6,
+        "name": "Sergei Bobrovsky",
+        "team": "Panthers",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 56,
+          "wins": 35,
+          "losses": 17,
+          "shutouts": 2.4,
+          "minutes": 3360,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.05,
+          "savePercentage": 0.1692
+        },
+        "fantasyPoints": 169.2
+      },
+      {
+        "rank": 7,
+        "name": "Dustin Wolf",
+        "team": "Flames",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 58,
+          "wins": 34,
+          "losses": 17,
+          "shutouts": 2.72,
+          "minutes": 3480,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.04,
+          "savePercentage": 0.16
+        },
+        "fantasyPoints": 160
+      },
+      {
+        "rank": 8,
+        "name": "Adin Hill",
+        "team": "Golden Knights",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 51,
+          "wins": 34,
+          "losses": 13,
+          "shutouts": 2.46,
+          "minutes": 3060,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.05,
+          "savePercentage": 0.1638
+        },
+        "fantasyPoints": 163.8
+      },
+      {
+        "rank": 9,
+        "name": "Darcy Kuemper",
+        "team": "Kings",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 56,
+          "wins": 34,
+          "losses": 18,
+          "shutouts": 2.4,
+          "minutes": 3360,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.05,
+          "savePercentage": 0.157
+        },
+        "fantasyPoints": 157
+      },
+      {
+        "rank": 10,
+        "name": "Anthony Stolarz",
+        "team": "Maple Leafs",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 43,
+          "wins": 24,
+          "losses": 15,
+          "shutouts": 2.42,
+          "minutes": 2580,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.03,
+          "savePercentage": 0.1412
+        },
+        "fantasyPoints": 141.2
+      },
+      {
+        "rank": 11,
+        "name": "Ilya Sorokin",
+        "team": "Islanders",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 59,
+          "wins": 29,
+          "losses": 25,
+          "shutouts": 2.73,
+          "minutes": 3540,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.03,
+          "savePercentage": 0.128
+        },
+        "fantasyPoints": 128
+      },
+      {
+        "rank": 12,
+        "name": "Joey Daccord",
+        "team": "Kraken",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 56,
+          "wins": 31,
+          "losses": 22,
+          "shutouts": 2.69,
+          "minutes": 3360,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.03,
+          "savePercentage": 0.1298
+        },
+        "fantasyPoints": 129.8
+      },
+      {
+        "rank": 13,
+        "name": "Logan Thompson",
+        "team": "Capitals",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 45,
+          "wins": 30,
+          "losses": 10,
+          "shutouts": 2.52,
+          "minutes": 2700,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.01,
+          "savePercentage": 0.13440000000000002
+        },
+        "fantasyPoints": 134.4
+      },
+      {
+        "rank": 14,
+        "name": "Jordan Binnington",
+        "team": "Blues",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 59,
+          "wins": 30,
+          "losses": 24,
+          "shutouts": 2.73,
+          "minutes": 3540,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.03,
+          "savePercentage": 0.118
+        },
+        "fantasyPoints": 118
+      },
+      {
+        "rank": 15,
+        "name": "Mackenzie Blackwood",
+        "team": "Avalanche",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 53,
+          "wins": 32,
+          "losses": 18,
+          "shutouts": 2.44,
+          "minutes": 3180,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.02,
+          "savePercentage": 0.12340000000000001
+        },
+        "fantasyPoints": 123.4
+      },
+      {
+        "rank": 16,
+        "name": "Sam Montembeault",
+        "team": "Canadiens",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 61,
+          "wins": 33,
+          "losses": 21,
+          "shutouts": 2.97,
+          "minutes": 3660,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.03,
+          "savePercentage": 0.1076
+        },
+        "fantasyPoints": 107.6
+      },
+      {
+        "rank": 17,
+        "name": "Juuse Saros",
+        "team": "Predators",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 60,
+          "wins": 29,
+          "losses": 27,
+          "shutouts": 2.8,
+          "minutes": 3600,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.04,
+          "savePercentage": 0.1102
+        },
+        "fantasyPoints": 110.2
+      },
+      {
+        "rank": 18,
+        "name": "Frederik Andersen",
+        "team": "Hurricanes",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 43,
+          "wins": 30,
+          "losses": 11,
+          "shutouts": 2.49,
+          "minutes": 2580,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.04,
+          "savePercentage": 0.1146
+        },
+        "fantasyPoints": 114.6
+      },
+      {
+        "rank": 19,
+        "name": "Thatcher Demko",
+        "team": "Canucks",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 52,
+          "wins": 31,
+          "losses": 17,
+          "shutouts": 2.86,
+          "minutes": 3120,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.04,
+          "savePercentage": 0.1044
+        },
+        "fantasyPoints": 104.4
+      },
+      {
+        "rank": 20,
+        "name": "Stuart Skinner",
+        "team": "Oilers",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 52,
+          "wins": 28,
+          "losses": 19,
+          "shutouts": 2.78,
+          "minutes": 3120,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.01,
+          "savePercentage": 0.096
+        },
+        "fantasyPoints": 96
+      },
+      {
+        "rank": 21,
+        "name": "Jacob Markstrom",
+        "team": "Devils",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 48,
+          "wins": 27,
+          "losses": 17,
+          "shutouts": 2.76,
+          "minutes": 2880,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.04,
+          "savePercentage": 0.09440000000000001
+        },
+        "fantasyPoints": 94.4
+      },
+      {
+        "rank": 22,
+        "name": "Charlie Lindgren",
+        "team": "Capitals",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 37,
+          "wins": 24,
+          "losses": 10,
+          "shutouts": 2.76,
+          "minutes": 2220,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.04,
+          "savePercentage": 0.095
+        },
+        "fantasyPoints": 95
+      },
+      {
+        "rank": 23,
+        "name": "Lukas Dostal",
+        "team": "Ducks",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 48,
+          "wins": 24,
+          "losses": 19,
+          "shutouts": 3.18,
+          "minutes": 2880,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.02,
+          "savePercentage": 0.0824
+        },
+        "fantasyPoints": 82.4
+      },
+      {
+        "rank": 24,
+        "name": "Linus Ullmark",
+        "team": "Senators",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 42,
+          "wins": 20,
+          "losses": 18,
+          "shutouts": 2.79,
+          "minutes": 2520,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.03,
+          "savePercentage": 0.085
+        },
+        "fantasyPoints": 85
+      },
+      {
+        "rank": 25,
+        "name": "Tristan Jarry",
+        "team": "Penguins",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 51,
+          "wins": 23,
+          "losses": 25,
+          "shutouts": 3.15,
+          "minutes": 3060,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.04,
+          "savePercentage": 0.07579999999999999
+        },
+        "fantasyPoints": 75.8
+      },
+      {
+        "rank": 26,
+        "name": "Elvis Merzlikins",
+        "team": "Blue Jackets",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 51,
+          "wins": 28,
+          "losses": 20,
+          "shutouts": 3.25,
+          "minutes": 3060,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.03,
+          "savePercentage": 0.07379999999999999
+        },
+        "fantasyPoints": 73.8
+      },
+      {
+        "rank": 27,
+        "name": "Joseph Woll",
+        "team": "Maple Leafs",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 39,
+          "wins": 20,
+          "losses": 16,
+          "shutouts": 2.85,
+          "minutes": 2340,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.02,
+          "savePercentage": 0.08120000000000001
+        },
+        "fantasyPoints": 81.2
+      },
+      {
+        "rank": 28,
+        "name": "John Gibson",
+        "team": "Red Wings",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 43,
+          "wins": 22,
+          "losses": 19,
+          "shutouts": 3.04,
+          "minutes": 2580,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.03,
+          "savePercentage": 0.0768
+        },
+        "fantasyPoints": 76.8
+      },
+      {
+        "rank": 29,
+        "name": "Ukko-Pekka Luukkonen",
+        "team": "Sabres",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 56,
+          "wins": 26,
+          "losses": 25,
+          "shutouts": 3.23,
+          "minutes": 3360,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.03,
+          "savePercentage": 0.0628
+        },
+        "fantasyPoints": 62.8
+      },
+      {
+        "rank": 30,
+        "name": "Karel Vejmelka",
+        "team": "Mammoth",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 53,
+          "wins": 27,
+          "losses": 21,
+          "shutouts": 3.09,
+          "minutes": 3180,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.01,
+          "savePercentage": 0.06459999999999999
+        },
+        "fantasyPoints": 64.6
+      },
+      {
+        "rank": 31,
+        "name": "Pyotr Kochetkov",
+        "team": "Hurricanes",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 39,
+          "wins": 25,
+          "losses": 13,
+          "shutouts": 2.83,
+          "minutes": 2340,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.03,
+          "savePercentage": 0.0664
+        },
+        "fantasyPoints": 66.4
+      },
+      {
+        "rank": 32,
+        "name": "Jeremy Swayman",
+        "team": "Bruins",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 57,
+          "wins": 26,
+          "losses": 25,
+          "shutouts": 3.04,
+          "minutes": 3420,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.04,
+          "savePercentage": 0.0502
+        },
+        "fantasyPoints": 50.2
+      },
+      {
+        "rank": 33,
+        "name": "Cam Talbot",
+        "team": "Red Wings",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 37,
+          "wins": 19,
+          "losses": 14,
+          "shutouts": 3.09,
+          "minutes": 2220,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.02,
+          "savePercentage": 0.058
+        },
+        "fantasyPoints": 58
+      },
+      {
+        "rank": 34,
+        "name": "Spencer Knight",
+        "team": "Blackhawks",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 49,
+          "wins": 18,
+          "losses": 27,
+          "shutouts": 3.28,
+          "minutes": 2940,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.02,
+          "savePercentage": 0.0434
+        },
+        "fantasyPoints": 43.4
+      },
+      {
+        "rank": 35,
+        "name": "Dan Vladar",
+        "team": "Flyers",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 24,
+          "wins": 12,
+          "losses": 10,
+          "shutouts": 2.99,
+          "minutes": 1440,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.03,
+          "savePercentage": 0.0448
+        },
+        "fantasyPoints": 44.8
+      },
+      {
+        "rank": 36,
+        "name": "Samuel Ersson",
+        "team": "Flyers",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 45,
+          "wins": 19,
+          "losses": 22,
+          "shutouts": 3.19,
+          "minutes": 2700,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.02,
+          "savePercentage": 0.026199999999999998
+        },
+        "fantasyPoints": 26.2
+      },
+      {
+        "rank": 37,
+        "name": "Petr Mrazek",
+        "team": "Ducks",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 21,
+          "wins": 9,
+          "losses": 8,
+          "shutouts": 3.28,
+          "minutes": 1260,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.01,
+          "savePercentage": 0.027600000000000003
+        },
+        "fantasyPoints": 27.6
+      },
+      {
+        "rank": 38,
+        "name": "Connor Ingram",
+        "team": "Oilers",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 15,
+          "wins": 7,
+          "losses": 4,
+          "shutouts": 2.97,
+          "minutes": 900,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0,
+          "savePercentage": 0.0232
+        },
+        "fantasyPoints": 23.2
+      },
+      {
+        "rank": 39,
+        "name": "Joonas Korpisalo",
+        "team": "Bruins",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 25,
+          "wins": 13,
+          "losses": 10,
+          "shutouts": 3.32,
+          "minutes": 1500,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0,
+          "savePercentage": 0.014
+        },
+        "fantasyPoints": 14
+      },
+      {
+        "rank": 40,
+        "name": "Philipp Grubauer",
+        "team": "Kraken",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 26,
+          "wins": 10,
+          "losses": 14,
+          "shutouts": 3.46,
+          "minutes": 1560,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.01,
+          "savePercentage": -0.0026
+        },
+        "fantasyPoints": -2.6
+      },
+      {
+        "rank": 41,
+        "name": "Vitek Vanecek",
+        "team": "Mammoth",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 14,
+          "wins": 6,
+          "losses": 6,
+          "shutouts": 3.54,
+          "minutes": 840,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0.01,
+          "savePercentage": 0.0034
+        },
+        "fantasyPoints": 3.4
+      },
+      {
+        "rank": 42,
+        "name": "Scott Wedgewood",
+        "team": "Avalanche",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 0,
+          "wins": 0,
+          "losses": 0,
+          "shutouts": 0,
+          "minutes": 0,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0,
+          "savePercentage": 0
+        },
+        "fantasyPoints": 0
+      },
+      {
+        "rank": 43,
+        "name": "Jet Greaves",
+        "team": "Blue Jackets",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 0,
+          "wins": 0,
+          "losses": 0,
+          "shutouts": 0,
+          "minutes": 0,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0,
+          "savePercentage": 0
+        },
+        "fantasyPoints": 0
+      },
+      {
+        "rank": 44,
+        "name": "Kevin Lankinen",
+        "team": "Canucks",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 0,
+          "wins": 0,
+          "losses": 0,
+          "shutouts": 0,
+          "minutes": 0,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0,
+          "savePercentage": 0
+        },
+        "fantasyPoints": 0
+      },
+      {
+        "rank": 45,
+        "name": "Yaroslav Askarov",
+        "team": "Sharks",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 0,
+          "wins": 0,
+          "losses": 0,
+          "shutouts": 0,
+          "minutes": 0,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0,
+          "savePercentage": 0
+        },
+        "fantasyPoints": 0
+      },
+      {
+        "rank": 46,
+        "name": "Carter HartFAGSuspended",
+        "team": "UNK",
+        "position": "F",
+        "year2026Projections": {
+          "gamesPlayed": 0,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "plusMinus": 0,
+          "penaltyMinutes": 0,
+          "powerPlayPoints": 0,
+          "averageTimeOnIce": "--",
+          "shotsOnGoal": 0
+        },
+        "fantasyPoints": 0
+      },
+      {
+        "rank": 47,
+        "name": "Marc-Andre Fleury",
+        "team": "Penguins",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 0,
+          "wins": 0,
+          "losses": 0,
+          "shutouts": 0,
+          "minutes": 0,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0,
+          "savePercentage": 0
+        },
+        "fantasyPoints": 0
+      },
+      {
+        "rank": 48,
+        "name": "Jonathan Quick",
+        "team": "Rangers",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 0,
+          "wins": 0,
+          "losses": 0,
+          "shutouts": 0,
+          "minutes": 0,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0,
+          "savePercentage": 0
+        },
+        "fantasyPoints": 0
+      },
+      {
+        "rank": 49,
+        "name": "Jakub Dobes",
+        "team": "Canadiens",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 0,
+          "wins": 0,
+          "losses": 0,
+          "shutouts": 0,
+          "minutes": 0,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0,
+          "savePercentage": 0
+        },
+        "fantasyPoints": 0
+      },
+      {
+        "rank": 50,
+        "name": "Joel Hofer",
+        "team": "Blues",
+        "position": "G",
+        "year2026Projections": {
+          "gamesStarted": 0,
+          "wins": 0,
+          "losses": 0,
+          "shutouts": 0,
+          "minutes": 0,
+          "overtimeLosses": 0,
+          "goalsAgainstAverage": 0,
+          "savePercentage": 0
+        },
+        "fantasyPoints": 0
+      }
+    ],
+    "totalScraped": 50,
+    "lastPage": 1
+  }
+}

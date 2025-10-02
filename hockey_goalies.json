@@ -1,0 +1,858 @@
+{
+  "scrapedAt": "2025-10-02T02:46:08.777Z",
+  "players": [
+    {
+      "rank": 1,
+      "name": "Connor Hellebuyck",
+      "team": "Jets",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 62,
+        "wins": 42,
+        "losses": 15,
+        "shutouts": 2.15,
+        "minutes": 3720,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.06,
+        "savePercentage": 0.2534
+      },
+      "fantasyPoints": 253.4
+    },
+    {
+      "rank": 2,
+      "name": "Jake Oettinger",
+      "team": "Stars",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 60,
+        "wins": 37,
+        "losses": 19,
+        "shutouts": 2.41,
+        "minutes": 3600,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.04,
+        "savePercentage": 0.204
+      },
+      "fantasyPoints": 204
+    },
+    {
+      "rank": 3,
+      "name": "Andrei Vasilevskiy",
+      "team": "Lightning",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 65,
+        "wins": 40,
+        "losses": 20,
+        "shutouts": 2.63,
+        "minutes": 3900,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.06,
+        "savePercentage": 0.1876
+      },
+      "fantasyPoints": 187.6
+    },
+    {
+      "rank": 4,
+      "name": "Igor Shesterkin",
+      "team": "Rangers",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 62,
+        "wins": 36,
+        "losses": 21,
+        "shutouts": 2.59,
+        "minutes": 3720,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.05,
+        "savePercentage": 0.1778
+      },
+      "fantasyPoints": 177.8
+    },
+    {
+      "rank": 5,
+      "name": "Filip Gustavsson",
+      "team": "Wild",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 62,
+        "wins": 37,
+        "losses": 19,
+        "shutouts": 2.76,
+        "minutes": 3720,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.06,
+        "savePercentage": 0.1716
+      },
+      "fantasyPoints": 171.6
+    },
+    {
+      "rank": 6,
+      "name": "Sergei Bobrovsky",
+      "team": "Panthers",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 56,
+        "wins": 35,
+        "losses": 17,
+        "shutouts": 2.4,
+        "minutes": 3360,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.05,
+        "savePercentage": 0.1692
+      },
+      "fantasyPoints": 169.2
+    },
+    {
+      "rank": 7,
+      "name": "Dustin Wolf",
+      "team": "Flames",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 58,
+        "wins": 34,
+        "losses": 17,
+        "shutouts": 2.72,
+        "minutes": 3480,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.04,
+        "savePercentage": 0.16
+      },
+      "fantasyPoints": 160
+    },
+    {
+      "rank": 8,
+      "name": "Adin Hill",
+      "team": "Golden Knights",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 51,
+        "wins": 34,
+        "losses": 13,
+        "shutouts": 2.46,
+        "minutes": 3060,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.05,
+        "savePercentage": 0.1638
+      },
+      "fantasyPoints": 163.8
+    },
+    {
+      "rank": 9,
+      "name": "Darcy Kuemper",
+      "team": "Kings",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 56,
+        "wins": 34,
+        "losses": 18,
+        "shutouts": 2.4,
+        "minutes": 3360,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.05,
+        "savePercentage": 0.157
+      },
+      "fantasyPoints": 157
+    },
+    {
+      "rank": 10,
+      "name": "Anthony Stolarz",
+      "team": "Maple Leafs",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 43,
+        "wins": 24,
+        "losses": 15,
+        "shutouts": 2.42,
+        "minutes": 2580,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.03,
+        "savePercentage": 0.1412
+      },
+      "fantasyPoints": 141.2
+    },
+    {
+      "rank": 11,
+      "name": "Ilya Sorokin",
+      "team": "Islanders",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 59,
+        "wins": 29,
+        "losses": 25,
+        "shutouts": 2.73,
+        "minutes": 3540,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.03,
+        "savePercentage": 0.128
+      },
+      "fantasyPoints": 128
+    },
+    {
+      "rank": 12,
+      "name": "Joey Daccord",
+      "team": "Kraken",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 56,
+        "wins": 31,
+        "losses": 22,
+        "shutouts": 2.69,
+        "minutes": 3360,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.03,
+        "savePercentage": 0.1298
+      },
+      "fantasyPoints": 129.8
+    },
+    {
+      "rank": 13,
+      "name": "Logan Thompson",
+      "team": "Capitals",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 45,
+        "wins": 30,
+        "losses": 10,
+        "shutouts": 2.52,
+        "minutes": 2700,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.01,
+        "savePercentage": 0.13440000000000002
+      },
+      "fantasyPoints": 134.4
+    },
+    {
+      "rank": 14,
+      "name": "Jordan Binnington",
+      "team": "Blues",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 59,
+        "wins": 30,
+        "losses": 24,
+        "shutouts": 2.73,
+        "minutes": 3540,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.03,
+        "savePercentage": 0.118
+      },
+      "fantasyPoints": 118
+    },
+    {
+      "rank": 15,
+      "name": "Mackenzie Blackwood",
+      "team": "Avalanche",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 53,
+        "wins": 32,
+        "losses": 18,
+        "shutouts": 2.44,
+        "minutes": 3180,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.02,
+        "savePercentage": 0.12340000000000001
+      },
+      "fantasyPoints": 123.4
+    },
+    {
+      "rank": 16,
+      "name": "Sam Montembeault",
+      "team": "Canadiens",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 61,
+        "wins": 33,
+        "losses": 21,
+        "shutouts": 2.97,
+        "minutes": 3660,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.03,
+        "savePercentage": 0.1076
+      },
+      "fantasyPoints": 107.6
+    },
+    {
+      "rank": 17,
+      "name": "Juuse Saros",
+      "team": "Predators",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 60,
+        "wins": 29,
+        "losses": 27,
+        "shutouts": 2.8,
+        "minutes": 3600,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.04,
+        "savePercentage": 0.1102
+      },
+      "fantasyPoints": 110.2
+    },
+    {
+      "rank": 18,
+      "name": "Frederik Andersen",
+      "team": "Hurricanes",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 43,
+        "wins": 30,
+        "losses": 11,
+        "shutouts": 2.49,
+        "minutes": 2580,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.04,
+        "savePercentage": 0.1146
+      },
+      "fantasyPoints": 114.6
+    },
+    {
+      "rank": 19,
+      "name": "Thatcher Demko",
+      "team": "Canucks",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 52,
+        "wins": 31,
+        "losses": 17,
+        "shutouts": 2.86,
+        "minutes": 3120,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.04,
+        "savePercentage": 0.1044
+      },
+      "fantasyPoints": 104.4
+    },
+    {
+      "rank": 20,
+      "name": "Stuart Skinner",
+      "team": "Oilers",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 52,
+        "wins": 28,
+        "losses": 19,
+        "shutouts": 2.78,
+        "minutes": 3120,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.01,
+        "savePercentage": 0.096
+      },
+      "fantasyPoints": 96
+    },
+    {
+      "rank": 21,
+      "name": "Jacob Markstrom",
+      "team": "Devils",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 48,
+        "wins": 27,
+        "losses": 17,
+        "shutouts": 2.76,
+        "minutes": 2880,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.04,
+        "savePercentage": 0.09440000000000001
+      },
+      "fantasyPoints": 94.4
+    },
+    {
+      "rank": 22,
+      "name": "Charlie Lindgren",
+      "team": "Capitals",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 37,
+        "wins": 24,
+        "losses": 10,
+        "shutouts": 2.76,
+        "minutes": 2220,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.04,
+        "savePercentage": 0.095
+      },
+      "fantasyPoints": 95
+    },
+    {
+      "rank": 23,
+      "name": "Lukas Dostal",
+      "team": "Ducks",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 48,
+        "wins": 24,
+        "losses": 19,
+        "shutouts": 3.18,
+        "minutes": 2880,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.02,
+        "savePercentage": 0.0824
+      },
+      "fantasyPoints": 82.4
+    },
+    {
+      "rank": 24,
+      "name": "Linus Ullmark",
+      "team": "Senators",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 42,
+        "wins": 20,
+        "losses": 18,
+        "shutouts": 2.79,
+        "minutes": 2520,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.03,
+        "savePercentage": 0.085
+      },
+      "fantasyPoints": 85
+    },
+    {
+      "rank": 25,
+      "name": "Tristan Jarry",
+      "team": "Penguins",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 51,
+        "wins": 23,
+        "losses": 25,
+        "shutouts": 3.15,
+        "minutes": 3060,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.04,
+        "savePercentage": 0.07579999999999999
+      },
+      "fantasyPoints": 75.8
+    },
+    {
+      "rank": 26,
+      "name": "Elvis Merzlikins",
+      "team": "Blue Jackets",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 51,
+        "wins": 28,
+        "losses": 20,
+        "shutouts": 3.25,
+        "minutes": 3060,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.03,
+        "savePercentage": 0.07379999999999999
+      },
+      "fantasyPoints": 73.8
+    },
+    {
+      "rank": 27,
+      "name": "Joseph Woll",
+      "team": "Maple Leafs",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 39,
+        "wins": 20,
+        "losses": 16,
+        "shutouts": 2.85,
+        "minutes": 2340,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.02,
+        "savePercentage": 0.08120000000000001
+      },
+      "fantasyPoints": 81.2
+    },
+    {
+      "rank": 28,
+      "name": "John Gibson",
+      "team": "Red Wings",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 43,
+        "wins": 22,
+        "losses": 19,
+        "shutouts": 3.04,
+        "minutes": 2580,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.03,
+        "savePercentage": 0.0768
+      },
+      "fantasyPoints": 76.8
+    },
+    {
+      "rank": 29,
+      "name": "Ukko-Pekka Luukkonen",
+      "team": "Sabres",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 56,
+        "wins": 26,
+        "losses": 25,
+        "shutouts": 3.23,
+        "minutes": 3360,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.03,
+        "savePercentage": 0.0628
+      },
+      "fantasyPoints": 62.8
+    },
+    {
+      "rank": 30,
+      "name": "Karel Vejmelka",
+      "team": "Mammoth",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 53,
+        "wins": 27,
+        "losses": 21,
+        "shutouts": 3.09,
+        "minutes": 3180,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.01,
+        "savePercentage": 0.06459999999999999
+      },
+      "fantasyPoints": 64.6
+    },
+    {
+      "rank": 31,
+      "name": "Pyotr Kochetkov",
+      "team": "Hurricanes",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 39,
+        "wins": 25,
+        "losses": 13,
+        "shutouts": 2.83,
+        "minutes": 2340,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.03,
+        "savePercentage": 0.0664
+      },
+      "fantasyPoints": 66.4
+    },
+    {
+      "rank": 32,
+      "name": "Jeremy Swayman",
+      "team": "Bruins",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 57,
+        "wins": 26,
+        "losses": 25,
+        "shutouts": 3.04,
+        "minutes": 3420,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.04,
+        "savePercentage": 0.0502
+      },
+      "fantasyPoints": 50.2
+    },
+    {
+      "rank": 33,
+      "name": "Cam Talbot",
+      "team": "Red Wings",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 37,
+        "wins": 19,
+        "losses": 14,
+        "shutouts": 3.09,
+        "minutes": 2220,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.02,
+        "savePercentage": 0.058
+      },
+      "fantasyPoints": 58
+    },
+    {
+      "rank": 34,
+      "name": "Spencer Knight",
+      "team": "Blackhawks",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 49,
+        "wins": 18,
+        "losses": 27,
+        "shutouts": 3.28,
+        "minutes": 2940,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.02,
+        "savePercentage": 0.0434
+      },
+      "fantasyPoints": 43.4
+    },
+    {
+      "rank": 35,
+      "name": "Dan Vladar",
+      "team": "Flyers",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 24,
+        "wins": 12,
+        "losses": 10,
+        "shutouts": 2.99,
+        "minutes": 1440,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.03,
+        "savePercentage": 0.0448
+      },
+      "fantasyPoints": 44.8
+    },
+    {
+      "rank": 36,
+      "name": "Samuel Ersson",
+      "team": "Flyers",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 45,
+        "wins": 19,
+        "losses": 22,
+        "shutouts": 3.19,
+        "minutes": 2700,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.02,
+        "savePercentage": 0.026199999999999998
+      },
+      "fantasyPoints": 26.2
+    },
+    {
+      "rank": 37,
+      "name": "Petr Mrazek",
+      "team": "Ducks",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 21,
+        "wins": 9,
+        "losses": 8,
+        "shutouts": 3.28,
+        "minutes": 1260,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.01,
+        "savePercentage": 0.027600000000000003
+      },
+      "fantasyPoints": 27.6
+    },
+    {
+      "rank": 38,
+      "name": "Connor Ingram",
+      "team": "Oilers",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 15,
+        "wins": 7,
+        "losses": 4,
+        "shutouts": 2.97,
+        "minutes": 900,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0,
+        "savePercentage": 0.0232
+      },
+      "fantasyPoints": 23.2
+    },
+    {
+      "rank": 39,
+      "name": "Joonas Korpisalo",
+      "team": "Bruins",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 25,
+        "wins": 13,
+        "losses": 10,
+        "shutouts": 3.32,
+        "minutes": 1500,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0,
+        "savePercentage": 0.014
+      },
+      "fantasyPoints": 14
+    },
+    {
+      "rank": 40,
+      "name": "Philipp Grubauer",
+      "team": "Kraken",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 26,
+        "wins": 10,
+        "losses": 14,
+        "shutouts": 3.46,
+        "minutes": 1560,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.01,
+        "savePercentage": -0.0026
+      },
+      "fantasyPoints": -2.6
+    },
+    {
+      "rank": 41,
+      "name": "Vitek Vanecek",
+      "team": "Mammoth",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 14,
+        "wins": 6,
+        "losses": 6,
+        "shutouts": 3.54,
+        "minutes": 840,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0.01,
+        "savePercentage": 0.0034
+      },
+      "fantasyPoints": 3.4
+    },
+    {
+      "rank": 42,
+      "name": "Scott Wedgewood",
+      "team": "Avalanche",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 0,
+        "wins": 0,
+        "losses": 0,
+        "shutouts": 0,
+        "minutes": 0,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0,
+        "savePercentage": 0
+      },
+      "fantasyPoints": 0
+    },
+    {
+      "rank": 43,
+      "name": "Jet Greaves",
+      "team": "Blue Jackets",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 0,
+        "wins": 0,
+        "losses": 0,
+        "shutouts": 0,
+        "minutes": 0,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0,
+        "savePercentage": 0
+      },
+      "fantasyPoints": 0
+    },
+    {
+      "rank": 44,
+      "name": "Kevin Lankinen",
+      "team": "Canucks",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 0,
+        "wins": 0,
+        "losses": 0,
+        "shutouts": 0,
+        "minutes": 0,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0,
+        "savePercentage": 0
+      },
+      "fantasyPoints": 0
+    },
+    {
+      "rank": 45,
+      "name": "Yaroslav Askarov",
+      "team": "Sharks",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 0,
+        "wins": 0,
+        "losses": 0,
+        "shutouts": 0,
+        "minutes": 0,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0,
+        "savePercentage": 0
+      },
+      "fantasyPoints": 0
+    },
+    {
+      "rank": 46,
+      "name": "Carter HartFAGSuspended",
+      "team": "UNK",
+      "position": "F",
+      "year2026Projections": {
+        "gamesPlayed": 0,
+        "goals": 0,
+        "assists": 0,
+        "points": 0,
+        "plusMinus": 0,
+        "penaltyMinutes": 0,
+        "powerPlayPoints": 0,
+        "averageTimeOnIce": "--",
+        "shotsOnGoal": 0
+      },
+      "fantasyPoints": 0
+    },
+    {
+      "rank": 47,
+      "name": "Marc-Andre Fleury",
+      "team": "Penguins",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 0,
+        "wins": 0,
+        "losses": 0,
+        "shutouts": 0,
+        "minutes": 0,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0,
+        "savePercentage": 0
+      },
+      "fantasyPoints": 0
+    },
+    {
+      "rank": 48,
+      "name": "Jonathan Quick",
+      "team": "Rangers",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 0,
+        "wins": 0,
+        "losses": 0,
+        "shutouts": 0,
+        "minutes": 0,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0,
+        "savePercentage": 0
+      },
+      "fantasyPoints": 0
+    },
+    {
+      "rank": 49,
+      "name": "Jakub Dobes",
+      "team": "Canadiens",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 0,
+        "wins": 0,
+        "losses": 0,
+        "shutouts": 0,
+        "minutes": 0,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0,
+        "savePercentage": 0
+      },
+      "fantasyPoints": 0
+    },
+    {
+      "rank": 50,
+      "name": "Joel Hofer",
+      "team": "Blues",
+      "position": "G",
+      "year2026Projections": {
+        "gamesStarted": 0,
+        "wins": 0,
+        "losses": 0,
+        "shutouts": 0,
+        "minutes": 0,
+        "overtimeLosses": 0,
+        "goalsAgainstAverage": 0,
+        "savePercentage": 0
+      },
+      "fantasyPoints": 0
+    }
+  ],
+  "totalScraped": 50,
+  "lastPage": 1
+}

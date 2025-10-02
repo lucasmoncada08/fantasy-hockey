@@ -1,0 +1,36 @@
+{
+  "name": "fantasy-hockey",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "scrape": "node --loader ts-node/esm src/main.ts",
+    "debug": "node --loader ts-node/esm src/debug.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucasmoncada08/fantasy-hockey.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/lucasmoncada08/fantasy-hockey/issues"
+  },
+  "homepage": "https://github.com/lucasmoncada08/fantasy-hockey#readme",
+  "devDependencies": {
+    "@types/node": "^24.6.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@types/cheerio": "^0.22.35",
+    "cheerio": "^1.1.2",
+    "puppeteer": "^24.23.0"
+  }
+}
