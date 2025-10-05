@@ -14,9 +14,10 @@ import {
   ListItemSecondaryAction,
   IconButton,
   Chip,
-  Alert
+  Alert,
+  Tooltip
 } from '@mui/material';
-import { Add as AddIcon, Star as StarIcon } from '@mui/icons-material';
+import { Add as AddIcon, Star as StarIcon, NightsStay as NightsStayIcon } from '@mui/icons-material';
 import { Player, PositionNeed, Position } from '../types/Player';
 import { PlayerAnalytics, formatVORP, formatScarcityIndex, getVORPTier } from '../utils/playerAnalytics';
 
@@ -93,6 +94,11 @@ const PlayerRecommendations: React.FC<PlayerRecommendationsProps> = ({
             </Typography>
             {showPositionNeed && (
               <StarIcon color="warning" sx={{ fontSize: 16 }} />
+            )}
+            {player.offDaysHeavy && (
+              <Tooltip title="Off-Nights Heavy Schedule" arrow>
+                <NightsStayIcon sx={{ fontSize: 16, color: '#9C27B0' }} />
+              </Tooltip>
             )}
           </Box>
         }

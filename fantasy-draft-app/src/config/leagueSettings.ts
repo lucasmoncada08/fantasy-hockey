@@ -62,7 +62,11 @@ export function getMyDraftPicks(rounds: number = 20): number[] {
   return picks;
 }
 
-// My draft picks for first 10 rounds
-export const MY_DRAFT_PICKS = getMyDraftPicks(10);
+// Total roster spots per team: 2C + 2LW + 2RW + 4D + 2G + 1Util + 4BN = 17
+export const TOTAL_ROSTER_SPOTS = 17;
+export const TOTAL_DRAFT_PICKS = DRAFT_SETTINGS.totalTeams * TOTAL_ROSTER_SPOTS; // 12 teams × 17 = 204
 
-console.log('My draft picks (first 10 rounds):', MY_DRAFT_PICKS);
+// My draft picks for all rounds
+export const MY_DRAFT_PICKS = getMyDraftPicks(TOTAL_ROSTER_SPOTS);
+
+console.log(`My draft picks (${TOTAL_ROSTER_SPOTS} rounds):`, MY_DRAFT_PICKS);

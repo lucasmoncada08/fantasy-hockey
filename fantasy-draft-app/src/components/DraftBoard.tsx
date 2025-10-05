@@ -13,11 +13,13 @@ import {
   Alert,
   CircularProgress,
   Tabs,
-  Tab
+  Tab,
+  Button
 } from '@mui/material';
+import { Undo as UndoIcon } from '@mui/icons-material';
 import { Player, DraftState, PositionNeed } from '../types/Player';
 import { excelReader } from '../utils/excelReader';
-import { LEAGUE_SETTINGS, MY_DRAFT_PICKS } from '../config/leagueSettings';
+import { LEAGUE_SETTINGS, MY_DRAFT_PICKS, TOTAL_DRAFT_PICKS } from '../config/leagueSettings';
 import { calculateVORP, PlayerAnalytics } from '../utils/playerAnalytics';
 import PlayerSearch from './PlayerSearch';
 import PositionSummary from './PositionSummary';
@@ -99,36 +101,43 @@ const DraftBoard: React.FC = () => {
       G: myRoster.filter(p => p.positions.includes('G')).length,
     };
 
+    // Total required spots before utility/bench
+    const requiredTotal = requirements.centers + requirements.leftWingers +
+                         requirements.rightWingers + requirements.defensemen + requirements.goalies;
+
+    // Allow overflow for utility and bench (total = 17 spots)
+    const totalRosterSpots = requiredTotal + requirements.utility + requirements.bench;
+
     const needs: PositionNeed[] = [
       {
         position: 'C',
         needed: requirements.centers,
         filled: filled.C,
-        priority: filled.C < requirements.centers ? 'HIGH' : 'LOW'
+        priority: filled.C < requirements.centers ? 'HIGH' : (myRoster.length < totalRosterSpots ? 'MEDIUM' : 'LOW')
       },
       {
         position: 'LW',
         needed: requirements.leftWingers,
         filled: filled.LW,
-        priority: filled.LW < requirements.leftWingers ? 'HIGH' : 'LOW'
+        priority: filled.LW < requirements.leftWingers ? 'HIGH' : (myRoster.length < totalRosterSpots ? 'MEDIUM' : 'LOW')
       },
       {
         position: 'RW',
         needed: requirements.rightWingers,
         filled: filled.RW,
-        priority: filled.RW < requirements.rightWingers ? 'HIGH' : 'LOW'
+        priority: filled.RW < requirements.rightWingers ? 'HIGH' : (myRoster.length < totalRosterSpots ? 'MEDIUM' : 'LOW')
       },
       {
         position: 'D',
         needed: requirements.defensemen,
         filled: filled.D,
-        priority: filled.D < requirements.defensemen ? 'HIGH' : 'LOW'
+        priority: filled.D < requirements.defensemen ? 'HIGH' : (myRoster.length < totalRosterSpots ? 'MEDIUM' : 'LOW')
       },
       {
         position: 'G',
         needed: requirements.goalies,
         filled: filled.G,
-        priority: filled.G < requirements.goalies ? 'HIGH' : 'LOW'
+        priority: filled.G < requirements.goalies ? 'HIGH' : (myRoster.length < totalRosterSpots ? 'MEDIUM' : 'LOW')
       }
     ];
 
@@ -139,6 +148,11 @@ const DraftBoard: React.FC = () => {
   const isMyPick = useMemo(() => {
     return draftState.myPicks.includes(draftState.currentPick);
   }, [draftState.currentPick, draftState.myPicks]);
+
+  // Check if draft is complete
+  const isDraftComplete = useMemo(() => {
+    return draftState.currentPick > TOTAL_DRAFT_PICKS;
+  }, [draftState.currentPick]);
 
   // Handle tab change
   const handleTabChange = (event: React.SyntheticEvent, newValue: number) => {
@@ -161,6 +175,35 @@ const DraftBoard: React.FC = () => {
       currentTeam: prev.currentTeam === LEAGUE_SETTINGS.teams ? 1 : prev.currentTeam + 1,
       draftedPlayers: [...prev.draftedPlayers, { ...player, isDrafted: true, draftPosition: prev.currentPick }],
       myRoster: isMyPick ? [...prev.myRoster, player] : prev.myRoster
+    }));
+  };
+
+  // Handle undo last draft pick
+  const handleUndoLastPick = () => {
+    if (draftState.draftedPlayers.length === 0) {
+      return; // Nothing to undo
+    }
+
+    const lastDraftedPlayer = draftState.draftedPlayers[draftState.draftedPlayers.length - 1];
+
+    // Check if this was a pick for my roster
+    const wasMyPick = draftState.myRoster.some(p => p.id === lastDraftedPlayer.id);
+
+    // Undraft the player
+    const updatedPlayers = players.map(p =>
+      p.id === lastDraftedPlayer.id
+        ? { ...p, isDrafted: false, draftPosition: undefined }
+        : p
+    );
+
+    setPlayers(updatedPlayers);
+
+    setDraftState(prev => ({
+      ...prev,
+      currentPick: prev.currentPick - 1,
+      currentTeam: prev.currentTeam === 1 ? LEAGUE_SETTINGS.teams : prev.currentTeam - 1,
+      draftedPlayers: prev.draftedPlayers.slice(0, -1),
+      myRoster: wasMyPick ? prev.myRoster.filter(p => p.id !== lastDraftedPlayer.id) : prev.myRoster
     }));
   };
 
@@ -194,9 +237,9 @@ const DraftBoard: React.FC = () => {
         <Typography variant="h4" component="h1" gutterBottom>
           Fantasy Hockey Draft Board
         </Typography>
-        <Box display="flex" gap={2} alignItems="center">
+        <Box display="flex" gap={2} alignItems="center" flexWrap="wrap">
           <Chip
-            label={`Pick ${draftState.currentPick}`}
+            label={`Pick ${draftState.currentPick} / ${TOTAL_DRAFT_PICKS}`}
             color="primary"
             variant={isMyPick ? "filled" : "outlined"}
           />
@@ -204,13 +247,30 @@ const DraftBoard: React.FC = () => {
             label={`Team ${draftState.currentTeam}`}
             color="secondary"
           />
-          {isMyPick && (
+          {isDraftComplete && (
+            <Chip
+              label="DRAFT COMPLETE!"
+              color="success"
+              variant="filled"
+            />
+          )}
+          {isMyPick && !isDraftComplete && (
             <Chip
               label="YOUR PICK!"
               color="success"
               variant="filled"
             />
           )}
+          <Button
+            variant="outlined"
+            color="warning"
+            startIcon={<UndoIcon />}
+            onClick={handleUndoLastPick}
+            disabled={draftState.draftedPlayers.length === 0}
+            size="small"
+          >
+            Undo Last Pick
+          </Button>
         </Box>
       </Box>
 
@@ -238,7 +298,7 @@ const DraftBoard: React.FC = () => {
             <Box mt={2}>
               <DraftTracker
                 draftState={draftState}
-                myPicks={MY_DRAFT_PICKS.slice(0, 10)}
+                myPicks={MY_DRAFT_PICKS}
               />
             </Box>
           </Box>

@@ -18,9 +18,10 @@ import {
   Chip,
   IconButton,
   TextField,
-  InputAdornment
+  InputAdornment,
+  Tooltip
 } from '@mui/material';
-import { Add as AddIcon, Search as SearchIcon } from '@mui/icons-material';
+import { Add as AddIcon, Search as SearchIcon, NightsStay as NightsStayIcon } from '@mui/icons-material';
 import { Player } from '../types/Player';
 import { PlayerAnalytics, formatVORP, formatScarcityIndex, getVORPTier } from '../utils/playerAnalytics';
 
@@ -104,9 +105,17 @@ const PlayersTable: React.FC<PlayersTableProps> = ({
   return (
     <Paper sx={{ p: 2 }}>
       <Box display="flex" justifyContent="space-between" alignItems="center" mb={2}>
-        <Typography variant="h6">
-          Available Players ({sortedPlayers.length})
-        </Typography>
+        <Box>
+          <Typography variant="h6">
+            Available Players ({sortedPlayers.length})
+          </Typography>
+          <Box display="flex" alignItems="center" gap={0.5} mt={0.5}>
+            <NightsStayIcon sx={{ fontSize: 14, color: '#9C27B0' }} />
+            <Typography variant="caption" color="textSecondary">
+              = Off-Nights Heavy Schedule
+            </Typography>
+          </Box>
+        </Box>
         <TextField
           size="small"
           placeholder="Search players..."
@@ -166,9 +175,16 @@ const PlayersTable: React.FC<PlayersTableProps> = ({
                 <TableRow key={player.id} hover>
                   <TableCell>{player.overallRank || '-'}</TableCell>
                   <TableCell>
-                    <Typography variant="body2" fontWeight="medium">
-                      {player.name}
-                    </Typography>
+                    <Box display="flex" alignItems="center" gap={1}>
+                      <Typography variant="body2" fontWeight="medium">
+                        {player.name}
+                      </Typography>
+                      {player.offDaysHeavy && (
+                        <Tooltip title="Off-Nights Heavy Schedule" arrow>
+                          <NightsStayIcon sx={{ fontSize: 16, color: '#9C27B0' }} />
+                        </Tooltip>
+                      )}
+                    </Box>
                   </TableCell>
                   <TableCell>{player.team}</TableCell>
                   <TableCell>

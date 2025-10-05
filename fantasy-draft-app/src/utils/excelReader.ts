@@ -123,24 +123,12 @@ export class ExcelDataReader {
       team: ['team', 'tm'],
       position: ['pos', 'position', 'positions'],
       rank: ['rank', 'rk', 'overall rank'],
-      gp: ['gp', 'games played', 'games'],
-      goals: ['g', 'goals'],
-      assists: ['a', 'assists'],
-      points: ['pts', 'points'],
-      plusMinus: ['+/-', 'plus minus', 'pm'],
-      pim: ['pim', 'penalty minutes'],
-      ppp: ['ppp', 'powerplay points', 'pp pts'],
-      sog: ['sog', 'shots', 'shots on goal'],
-      fantasyPoints: ['fantasy points', 'fpts', 'total'],
+      fantasyPoints: ['fp', 'fantasy points', 'fpts', 'total'],
       vorp: ['vorp', 'value over replacement'],
       adp: ['adp', 'average draft position'],
-      // Goalie stats
-      wins: ['w', 'wins'],
-      losses: ['l', 'losses'],
-      saves: ['sv', 'saves'],
-      shutouts: ['sho', 'shutouts'],
-      gaa: ['gaa', 'goals against average'],
-      svPct: ['sv%', 'save percentage']
+      // Schedule indicators
+      offDaysHeavy: ['off-nights heavy', 'off nights heavy', 'off-night heavy', 'off night heavy', 'off nights', 'off-nights'],
+      easySchedule: ['easy schedule', 'easy sched']
     };
 
     headerRow.forEach((cell, index) => {
@@ -149,7 +137,7 @@ export class ExcelDataReader {
       const cellLower = cell.toLowerCase().trim();
 
       for (const [key, variants] of Object.entries(columnMappings)) {
-        if (variants.some(variant => cellLower.includes(variant))) {
+        if (variants.some(variant => cellLower === variant)) {
           map[key] = index;
           break;
         }
@@ -168,21 +156,29 @@ export class ExcelDataReader {
     const positions = this.parsePositions(positionStr);
     if (positions.length === 0) return null;
 
+    const isGoalie = positions.includes('G');
+
+    // For goalies, use different column indices
+    // Skaters: GP=16, G=18, A=19, PTS=20, SOG=21, PPP=23, BLK=26, HIT=27, +/-=28, PIM=29
+    // Goalies: GP=35, W=36, L=37, OTL=38, SO=39, SV=40, GA=41, SV%=42, GAA=43
+
     const player: Player = {
       id: this.generatePlayerId(name),
       name,
       team: row[columnMap.team]?.toString() || '',
       positions,
 
-      // Stats
-      gamesPlayed: this.parseNumber(row[columnMap.gp]) || 82,
-      goals: this.parseNumber(row[columnMap.goals]) || 0,
-      assists: this.parseNumber(row[columnMap.assists]) || 0,
-      points: this.parseNumber(row[columnMap.points]) || 0,
-      plusMinus: this.parseNumber(row[columnMap.plusMinus]) || 0,
-      penaltyMinutes: this.parseNumber(row[columnMap.pim]) || 0,
-      powerPlayPoints: this.parseNumber(row[columnMap.ppp]) || 0,
-      shotsOnGoal: this.parseNumber(row[columnMap.sog]) || 0,
+      // Stats - use appropriate columns based on player type
+      gamesPlayed: this.parseNumber(row[isGoalie ? 35 : 16]) || (isGoalie ? 60 : 82),
+      goals: this.parseNumber(row[18]) || 0,
+      assists: this.parseNumber(row[19]) || 0,
+      points: this.parseNumber(row[20]) || 0,
+      plusMinus: this.parseNumber(row[28]) || 0,
+      penaltyMinutes: this.parseNumber(row[29]) || 0,
+      powerPlayPoints: this.parseNumber(row[23]) || 0,
+      shotsOnGoal: this.parseNumber(row[21]) || 0,
+      hits: this.parseNumber(row[27]) || 0,
+      blocks: this.parseNumber(row[26]) || 0,
 
       // Calculated values
       fantasyPoints: this.parseNumber(row[columnMap.fantasyPoints]) || 0,
@@ -193,9 +189,26 @@ export class ExcelDataReader {
       // ADP
       adp: this.parseNumber(row[columnMap.adp]),
 
+      // Schedule indicators - check for 'Y', 'Yes', or checkbox mark
+      offDaysHeavy: this.parseBooleanIndicator(row[columnMap.offDaysHeavy]),
+      easySchedule: this.parseBooleanIndicator(row[columnMap.easySchedule]),
+
       // Draft status
       isDrafted: false
     };
+
+    // Add goalie-specific stats if it's a goalie
+    if (isGoalie) {
+      (player as any).wins = this.parseNumber(row[36]) || 0;
+      (player as any).losses = this.parseNumber(row[37]) || 0;
+      (player as any).overtimeLosses = this.parseNumber(row[38]) || 0;
+      (player as any).saves = this.parseNumber(row[40]) || 0;
+      (player as any).goalsAgainst = this.parseNumber(row[41]) || 0;
+      (player as any).shutouts = this.parseNumber(row[39]) || 0;
+      (player as any).savePercentage = this.parseNumber(row[42]) || 0;
+      (player as any).goalsAgainstAverage = this.parseNumber(row[43]) || 0;
+      (player as any).gamesStarted = this.parseNumber(row[35]) || 0;
+    }
 
     return player;
   }
@@ -217,6 +230,14 @@ export class ExcelDataReader {
     if (value === null || value === undefined || value === '') return undefined;
     const num = parseFloat(value.toString());
     return isNaN(num) ? undefined : num;
+  }
+
+  private parseBooleanIndicator(value: any): boolean {
+    if (value === null || value === undefined || value === '') return false;
+    const str = value.toString().toLowerCase().trim();
+    // Check for common boolean indicators: Y, Yes, X, checkbox, TRUE
+    return str === 'y' || str === 'yes' || str === 'x' || str === '✓' ||
+           str === 'true' || str === '1' || str === 'v';
   }
 
   private generatePlayerId(name: string): string {

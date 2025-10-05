@@ -18,8 +18,10 @@ import {
   TableContainer,
   TableHead,
   TableRow,
-  Avatar
+  Avatar,
+  Tooltip
 } from '@mui/material';
+import { NightsStay as NightsStayIcon } from '@mui/icons-material';
 import { Player } from '../types/Player';
 
 interface PlayerSearchProps {
@@ -92,9 +94,16 @@ const PlayerSearch: React.FC<PlayerSearchProps> = ({
                 {player.name.split(' ').map(n => n[0]).join('')}
               </Avatar>
               <Box flex={1}>
-                <Typography variant="body2" fontWeight="bold">
-                  {player.name}
-                </Typography>
+                <Box display="flex" alignItems="center" gap={0.5}>
+                  <Typography variant="body2" fontWeight="bold">
+                    {player.name}
+                  </Typography>
+                  {player.offDaysHeavy && (
+                    <Tooltip title="Off-Nights Heavy Schedule" arrow>
+                      <NightsStayIcon sx={{ fontSize: 14, color: '#9C27B0' }} />
+                    </Tooltip>
+                  )}
+                </Box>
                 <Typography variant="caption" color="textSecondary">
                   {player.team} • {player.positions.join('/')} • {player.fantasyPoints.toFixed(1)} pts
                 </Typography>
@@ -115,9 +124,16 @@ const PlayerSearch: React.FC<PlayerSearchProps> = ({
         <Paper sx={{ p: 2, mb: 2 }}>
           <Box display="flex" justifyContent="space-between" alignItems="flex-start" mb={2}>
             <Box>
-              <Typography variant="h6">
-                {selectedPlayer.name}
-              </Typography>
+              <Box display="flex" alignItems="center" gap={1}>
+                <Typography variant="h6">
+                  {selectedPlayer.name}
+                </Typography>
+                {selectedPlayer.offDaysHeavy && (
+                  <Tooltip title="Off-Nights Heavy Schedule" arrow>
+                    <NightsStayIcon sx={{ fontSize: 20, color: '#9C27B0' }} />
+                  </Tooltip>
+                )}
+              </Box>
               <Box display="flex" gap={1} mt={1}>
                 <Chip label={selectedPlayer.team} size="small" />
                 {selectedPlayer.positions.map(pos => (
