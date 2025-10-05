@@ -1,0 +1,9 @@
+# Large data files
+2025-26-Fantasy-Projections-Yahoo-2.xlsx
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+

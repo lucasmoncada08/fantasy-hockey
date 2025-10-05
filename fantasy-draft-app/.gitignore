@@ -21,3 +21,6 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Large data files
+2025-26-Fantasy-Projections-Yahoo-2.xlsx
